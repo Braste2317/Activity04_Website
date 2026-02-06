@@ -1,0 +1,42 @@
+header {
+    background-color: #333; 
+    color: #fff;
+    padding: 10px 0;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+footer {
+    background-color: #333;      
+    padding: 20px 0;                
+    border-top: 2px solid #ccc;
+    text-align: center;             
+    font-family: Arial, sans-serif;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;        /* Horizontal layout like header nav */
+    gap: 30px;                      /* Even spacing between links */
+}
+
+footer p {
+    text-decoration: none;
+    color: #fff;                    /* Same link color as header */
+    font-weight: bold;
+}
+
